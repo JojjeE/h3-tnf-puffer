@@ -75,7 +75,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-snowfestival\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-snowfestival\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -94,7 +94,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-bangkok\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-bangkok\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -113,7 +113,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-sapienza\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-sapienza\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -132,7 +132,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-miami\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-miami\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -151,7 +151,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-sanfortuna\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -170,7 +170,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-summersuave\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-summersuave\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -189,7 +189,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-summersightseeing\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -208,7 +208,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-casualundercover\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-casualundercover\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -227,7 +227,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-midnightblack\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-midnightblack\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -246,7 +246,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-marrakesh\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-marrakesh\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -265,7 +265,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-tropicalsuit\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -284,7 +284,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-smartcasual\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-smartcasual\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -303,7 +303,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-raver\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-raver\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -322,7 +322,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-luckyducky\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-luckyducky\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -380,7 +380,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-snowfestival\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-snowfestival\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -399,7 +399,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-bangkok\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-bangkok\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -418,7 +418,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-sapienza\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-sapienza\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -437,7 +437,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-miami\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-miami\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -456,7 +456,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-sanfortuna\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -475,7 +475,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-summersuave\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-summersuave\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -494,7 +494,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-summersightseeing\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -513,7 +513,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-casualundercover\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-casualundercover\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -532,7 +532,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-midnightblack\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-midnightblack\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -551,7 +551,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-marrakesh\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-marrakesh\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -570,7 +570,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-tropicalsuit\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -589,7 +589,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-smartcasual\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-smartcasual\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -608,7 +608,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-raver\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-raver\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -627,7 +627,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-luckyducky\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-luckyducky\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -685,7 +685,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-snowfestival\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-snowfestival\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -704,7 +704,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-bangkok\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-bangkok\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -723,7 +723,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-sapienza\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-sapienza\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -742,7 +742,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-miami\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-miami\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -761,7 +761,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-sanfortuna\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -780,7 +780,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-summersuave\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-summersuave\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -799,7 +799,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-summersightseeing\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -818,7 +818,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-casualundercover\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-casualundercover\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -837,7 +837,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-midnightblack\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-midnightblack\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -856,7 +856,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-marrakesh\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-marrakesh\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -875,7 +875,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-tropicalsuit\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -894,7 +894,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-smartcasual\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-smartcasual\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -913,7 +913,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-raver\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-raver\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -932,7 +932,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-luckyducky\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-luckyducky\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -990,7 +990,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-snowfestival\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-snowfestival\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1009,7 +1009,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-bangkok\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-bangkok\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1028,7 +1028,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-sapienza\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-sapienza\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1047,7 +1047,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-miami\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-miami\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1066,7 +1066,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-sanfortuna\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1085,7 +1085,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-summersuave\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-summersuave\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1104,7 +1104,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-summersightseeing\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1123,7 +1123,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-casualundercover\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-casualundercover\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1142,7 +1142,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-midnightblack\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-midnightblack\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1161,7 +1161,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-marrakesh\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-marrakesh\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1180,7 +1180,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-tropicalsuit\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1199,7 +1199,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-smartcasual\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-smartcasual\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1218,7 +1218,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-raver\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-raver\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1237,7 +1237,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-luckyducky\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-luckyducky\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1295,7 +1295,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-snowfestival\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-snowfestival\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1314,7 +1314,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-bangkok\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-bangkok\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1333,7 +1333,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-sapienza\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-sapienza\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1352,7 +1352,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-miami\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-miami\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1371,7 +1371,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-sanfortuna\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1390,7 +1390,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-summersuave\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-summersuave\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1409,7 +1409,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-summersightseeing\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1428,7 +1428,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-casualundercover\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-casualundercover\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1447,7 +1447,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-midnightblack\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-midnightblack\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1466,7 +1466,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-marrakesh\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-marrakesh\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1485,7 +1485,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-tropicalsuit\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1504,7 +1504,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-smartcasual\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-smartcasual\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1523,7 +1523,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-raver\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-raver\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1542,7 +1542,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-luckyducky\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-luckyducky\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1600,7 +1600,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-snowfestival\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-snowfestival\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1619,7 +1619,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-bangkok\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-bangkok\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1638,7 +1638,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-sapienza\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-sapienza\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1657,7 +1657,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-miami\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-miami\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1676,7 +1676,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-sanfortuna\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1695,7 +1695,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-summersuave\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-summersuave\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1714,7 +1714,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-summersightseeing\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1733,7 +1733,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-casualundercover\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-casualundercover\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1752,7 +1752,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-midnightblack\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-midnightblack\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1771,7 +1771,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-marrakesh\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-marrakesh\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1790,7 +1790,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-tropicalsuit\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1809,7 +1809,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-smartcasual\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-smartcasual\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1828,7 +1828,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-raver\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-raver\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1847,7 +1847,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") != Some(\"custom-luckyducky\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"custom\") == Some(\"custom-luckyducky\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1905,7 +1905,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-snowfestival\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-snowfestival\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-snowfestival\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-snowfestival\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1924,7 +1924,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-bangkok\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-bangkok\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-bangkok\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-bangkok\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1943,7 +1943,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-sapienza\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-sapienza\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-sapienza\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-sapienza\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1962,7 +1962,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-miami\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-miami\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-miami\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-miami\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1981,7 +1981,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-sanfortuna\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-sanfortuna\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-sanfortuna\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -2000,7 +2000,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-summersuave\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-summersuave\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-summersuave\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-summersuave\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -2019,7 +2019,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-summersightseeing\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-summersightseeing\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-summersightseeing\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -2038,7 +2038,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-casualundercover\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-casualundercover\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-casualundercover\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-casualundercover\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -2057,7 +2057,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-midnightblack\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-midnightblack\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-midnightblack\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-midnightblack\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -2076,7 +2076,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-marrakesh\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-marrakesh\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-marrakesh\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-marrakesh\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -2095,7 +2095,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-tropicalsuit\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-tropicalsuit\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-tropicalsuit\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -2114,7 +2114,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-smartcasual\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-smartcasual\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-smartcasual\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-smartcasual\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -2133,7 +2133,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-raver\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-raver\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-raver\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-raver\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -2152,7 +2152,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") != Some(\"black-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") != Some(\"blue-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") != Some(\"green-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") != Some(\"bamn-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") != Some(\"bamnred-luckyducky\") && mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") != Some(\"thefall-luckyducky\")",
+								"condition": "mod_option(\"Jojje.TNFPuffer@1.1.1\", \"black\") == Some(\"black-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"blue\") == Some(\"blue-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"green\") == Some(\"green-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamn\") == Some(\"bamn-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"bamnred\") == Some(\"bamnred-luckyducky\") || mod_option(\"Jojje.TNFPuffer@1.1.1\", \"thefall\") == Some(\"thefall-luckyducky\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
