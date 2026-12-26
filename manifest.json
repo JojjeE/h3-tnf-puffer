@@ -2236,6 +2236,17 @@
 											"2_patches/variant/custom/diffuse/camo"
 										]
 									}
+								},
+								{
+									"id": "custom-diffuse-inverted-camo",
+									"name": "Inverted Camo",
+									"description": "Inverted camo diffuse texture.",
+									"image": "custom_diffuse_inverted_camo.jpg",
+									"data": {
+										"contentFolders": [
+											"2_patches/variant/custom/diffuse/invertedcamo"
+										]
+									}
 								}
 							]
 						},
