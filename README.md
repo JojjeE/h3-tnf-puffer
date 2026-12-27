@@ -3,4 +3,4 @@ Now you too can be the driplord. Choose from 7 variants. Install them for Peacoc
 
 ---
 
-`Jojje.TNFPuffer` v2.0.0, by Jojje. This README was automatically generated from the mod's manifest.
+`Jojje.TNFPuffer` v2.0.1, by Jojje. This README was automatically generated from the mod's manifest.

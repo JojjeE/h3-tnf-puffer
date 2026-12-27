@@ -4,8 +4,8 @@
 	"name": "TNF Puffer",
 	"description": "Now you too can be the driplord. Choose from 7 variants. Install them for Peacock or replace the Snow Festival Suit, or a casual suit of your choice.",
 	"authors": ["Jojje"],
-	"version": "2.0.0",
-	"frameworkVersion": "3.0.5",
+	"version": "2.0.1",
+	"frameworkVersion": "3.0.7",
 	"url": "https://github.com/JojjeE/h3-tnf-puffer",
 	"conditions": {
 		"supportedGames": ["h3"]
